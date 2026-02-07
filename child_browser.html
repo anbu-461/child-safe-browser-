@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Child Safe Browser</title>
+</head>
+<body style="text-align:center; padding:30px;">
+
+<h2>🧒 Child Safe Browser</h2>
+
+<form method="POST">
+    <input type="text" name="url" placeholder="Enter allowed website" required
+           style="width:60%; padding:10px;">
+    <br><br>
+    <button type="submit" style="padding:10px 20px;">Open</button>
+</form>
+
+{% if message %}
+    <p>{{ message }}</p>
+{% endif %}
+
+</body>
+</html>
